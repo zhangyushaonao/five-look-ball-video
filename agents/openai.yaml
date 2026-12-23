@@ -1,0 +1,3 @@
+interface:
+  display_name: "棒球击球变装"
+  short_description: "同一人物按五张底图逐套换装，用固定彩色母片生成视频"
